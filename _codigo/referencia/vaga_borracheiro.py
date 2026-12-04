@@ -16,7 +16,7 @@ FOTO = os.path.join(RAIZ, "site", "cambio", "c4_maquina_elevador.jpg")
 CARD = (30, 32, 36)
 
 DADOS = dict(
-    selo="ESTAMOS CONTRATANDO", cargo="BORRACHEIRO", vagas="1 VAGA",
+    selo="ESTAMOS CONTRATANDO", cargo="BORRACHEIRO", vagas=None,   # ex.: "1 VAGA" mostra a caixa no canto de cima
     resumo="ALINHAMENTO · BALANCEAMENTO · TROCA DE ÓLEO",
     destaque=("SALÁRIO FIXO + ATÉ 20%", "de premiação por meta"),
     cards=("CARTEIRA ASSINADA", "ESCALA 5X2", "PASSAGEM"),
@@ -59,10 +59,11 @@ def vaga(W, H, out, oy=0, foto_h=500):
     c = Image.composite(Image.new("RGB", (W, H), GRAF), c, g.resize((W, H)))
     d = ImageDraw.Draw(c); d.rectangle((0, 0, W, 12), fill=GOLD)
 
-    # Logo + número de vagas
+    # Logo (+ caixa com o número de vagas, se informado)
     lh = logo_novo(c, 240, M - 4, oy + 38)
-    f = bc(46); tw = d.textlength(D["vagas"], font=f)
-    pill(d, W - M - tw - 52, oy + 66, D["vagas"], f, GRAF, GOLD, padx=26, pady=13)
+    if D["vagas"]:
+        f = bc(46); tw = d.textlength(D["vagas"], font=f)
+        pill(d, W - M - tw - 52, oy + 66, D["vagas"], f, GRAF, GOLD, padx=26, pady=13)
 
     # Título
     y = oy + 38 + lh + 22

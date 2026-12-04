@@ -8,6 +8,7 @@ Uso:  python3 _codigo/referencia/capa_marketplace.py
 Gera: 2026-12/facebook/capa_marketplace.jpg            (subir no Facebook)
       2026-12/facebook/capa_marketplace_simulacao.jpg  (conferência com a foto de perfil por cima)
       2026-12/facebook/perfil_logo_novo.jpg            (foto de perfil com o logo novo, sem WhatsApp)
+      2026-12/facebook/perfil_logo_novo_previa_redonda.jpg  (conferência do corte em círculo)
 """
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -75,10 +76,15 @@ def capa():
     out = os.path.join(SAIDA, "capa_marketplace.jpg"); c.save(out, quality=95, subsampling=0); return out
 
 def perfil():
-    """Foto de perfil quadrada com o logo novo, sem o WhatsApp (o círculo corta os cantos)."""
-    S = 1080; c = Image.new("RGB", (S, S), (0, 0, 0)); w = 760
-    h = round(LOGO_NOVO.height * w / LOGO_NOVO.width); logo_novo(c, w, (S - w) // 2, (S - h) // 2)
-    out = os.path.join(SAIDA, "perfil_logo_novo.jpg"); c.save(out, quality=95, subsampling=0); return out
+    """Foto de perfil quadrada com o logo novo, sem o WhatsApp. O Facebook corta em círculo:
+    o logo fica todo dentro do círculo, com folga para a borda branca."""
+    S = 1080; c = Image.new("RGB", (S, S), (0, 0, 0)); w = 840
+    h = round(LOGO_NOVO.height * w / LOGO_NOVO.width); logo_novo(c, w, (S - w) // 2, (S - h) // 2 - 8)
+    out = os.path.join(SAIDA, "perfil_logo_novo.jpg"); c.save(out, quality=95, subsampling=0)
+    # prévia redonda, só para conferir o corte
+    m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).ellipse((0, 0, S, S), fill=255)
+    pv = Image.new("RGB", (S + 80, S + 80), WHITE); pv.paste(c, (40, 40), m)
+    pv.save(os.path.join(SAIDA, "perfil_logo_novo_previa_redonda.jpg"), quality=90); return out
 
 def simulacao(capa_path, perfil_path):
     """Capa com a foto de perfil por cima, como na tela do Marketplace, para conferir que nada fica tampado."""

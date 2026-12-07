@@ -1,6 +1,6 @@
 {
  "baseline_pendente": false,
- "observacao": "Na primeira execução da produção diária, liste a pasta inteira e grave em 'conhecidos' todos os arquivos que já existem (caminho relativo, tamanho, mtimeMs). Depois, arquivo NOVO = caminho que não está em 'conhecidos'. Atualize 'usados' sempre que usar um arquivo. | 24/10: arquivos soltos de 21/10 registrados (mtimeMs null = registrado sem mtime do notebook); descrição de cada um em \"catalogo\". | 02/11: o Fernando moveu os arquivos soltos para \"Anúncio Star/Tudo até Outubro 26/\" e criou \"Anúncio Star/Novembro 26/\"; chaves remapeadas para os caminhos novos.",
+ "observacao": "Na primeira execução da produção diária, liste a pasta inteira e grave em 'conhecidos' todos os arquivos que já existem (caminho relativo, tamanho, mtimeMs). Depois, arquivo NOVO = caminho que não está em 'conhecidos'. Atualize 'usados' sempre que usar um arquivo. | 24/10: arquivos soltos de 21/10 registrados (mtimeMs null = registrado sem mtime do notebook); descrição de cada um em \"catalogo\". | 02/11: o Fernando moveu os arquivos soltos para \"Anúncio Star/Tudo até Outubro 26/\" e criou \"Anúncio Star/Novembro 26/\"; chaves remapeadas para os caminhos novos. | 06/12: a produção diária rodou sem o notebook (lote-2026-12-06 só com material do repositório; nenhum arquivo da pasta usado; verificação de arquivos novos não feita).",
  "pasta": "C:\\Users\\ferna\\OneDrive\\Área de Trabalho\\Fotos Star",
  "usados": {
   "Anúncio Star/Câmbio Automático_/Câmbio Mercedes C200/IMG_0878.HEIC": "lote1 story + carrossel",

@@ -10,7 +10,7 @@ Vídeos: IMG_6923 (giro: ix35, máquina, Havoline, Lubrax), IMG_6924 (Havoline n
 máquina com óleo novo x velho, dedo apontando), IMG_6928 (ix35 descendo do elevador, 47 s → time-lapse), IMG_6929 (ix35
 saindo; placa real à mostra na frente e atrás: só o trecho de lado). IMG_6926 (esteira com clientes) NÃO usado: placas de
 outros carros e o número fixo na fachada aparecem.
-Uso: python3 reel_ix35_1208.py <pasta com os .mov> <saída.mp4>"""
+Uso: python3 reel_ix35_1208.py <pasta com os .mov> <saída.mp4> [voz]   (voz = versão 2 com a locução John Edgard)"""
 import sys, os, glob
 sys.path.insert(0, "/home/claude/staroleo-instagram/_codigo"); sys.path.insert(0, "/home/claude/staroleo-instagram/_codigo/referencia")
 import reel_lib_textoes as RL
@@ -28,16 +28,32 @@ def clipe_cor(src, ss, dur_src, dur, out):
             f"setpts={f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},{cor_video(src)},format=yuv420p",
             "-t", str(dur)] + enc(out))
 RL.clipe = clipe_cor
-C = [
-  dict(kind="clip", src=v(6927), ss=4.5, dur_src=2.4, dur=2.4, txt=[("ÓLEO NOVO X ÓLEO VELHO", "w"), ("OLHA A DIFERENÇA", "g")]),
-  dict(kind="clip", src=v(6927), ss=9.4, dur_src=2.0, dur=2.0, txt=[("VERMELHINHO: NOVO", "w"), ("ALARANJADO: VELHO", "g")]),
-  dict(kind="clip", src=v(6923), ss=0.2, dur_src=1.9, dur=1.9, txt=[("HYUNDAI IX35", "w"), ("NA STAR", "g")]),
-  dict(kind="clip", src=v(6924), ss=3.0, dur_src=2.0, dur=2.0, txt=[("HAVOLINE ATF", "w"), ("NA MÁQUINA", "g")]),
-  dict(kind="clip", src=v(6923), ss=9.0, dur_src=1.8, dur=1.8, txt=[("E A TROCA DO", "w"), ("ÓLEO DO MOTOR", "g")]),
-  dict(kind="clip", src=v(6927), ss=26.0, dur_src=2.0, dur=2.0, txt=[("NADA ESCONDIDO.", "w"), ("TUDO TRANSPARENTE.", "g")]),
-  dict(kind="clip", src=v(6928), ss=5.0, dur_src=41.0, dur=3.0, txt=[("SERVIÇO FINALIZADO.", "w"), ("DESCENDO DO ELEVADOR", "g")]),
-  dict(kind="clip", src=v(6929), ss=9.0, dur_src=3.4, dur=2.6, txt=[("PRONTO PRO FIM", "w"), ("DE ANO TRANQUILO", "g")]),
-]
+VOZ = R + "2026-12/fontes/ix35_1208/locucao_ix35.mp3"
+COM_VOZ = len(sys.argv) > 3 and sys.argv[3] == "voz"
+if COM_VOZ:
+    # v2 (08/12, pedido do Fernando: "com som tá sem graça"): locução John Edgard 24,7 s; cada cena dura o trecho da fala
+    C = [
+      dict(kind="clip", src=v(6927), ss=4.5, dur_src=1.4, dur=1.4, txt=[("ÓLEO NOVO X ÓLEO VELHO", "w"), ("OLHA A DIFERENÇA", "g")]),
+      dict(kind="clip", src=v(6927), ss=9.4, dur_src=2.0, dur=2.0, txt=[("O VERMELHINHO", "w"), ("É O ÓLEO NOVO", "g")]),
+      dict(kind="clip", src=v(6927), ss=11.2, dur_src=2.6, dur=2.8, txt=[("O ALARANJADO", "w"), ("É O VELHO", "g")]),
+      dict(kind="clip", src=v(6923), ss=0.2, dur_src=1.9, dur=1.9, txt=[("HYUNDAI IX35", "w"), ("NA STAR", "g")]),
+      dict(kind="clip", src=v(6924), ss=2.6, dur_src=2.9, dur=2.9, txt=[("TROCA COMPLETA", "w"), ("NA MÁQUINA", "g")]),
+      dict(kind="clip", src=v(6923), ss=9.0, dur_src=1.95, dur=1.95, txt=[("E A TROCA DO", "w"), ("ÓLEO DO MOTOR", "g")]),
+      dict(kind="clip", src=v(6927), ss=26.0, dur_src=2.15, dur=2.15, txt=[("NADA ESCONDIDO.", "w"), ("TUDO TRANSPARENTE.", "g")]),
+      dict(kind="clip", src=v(6928), ss=5.0, dur_src=30.0, dur=2.1, txt=[("SERVIÇO PRONTO.", "w"), ("DESCENDO DO ELEVADOR", "g")]),
+      dict(kind="clip", src=v(6929), ss=9.0, dur_src=2.3, dur=1.7, txt=[("PRO FIM DE ANO", "w"), ("TRANQUILO", "g")]),
+    ]
+else:
+    C = [
+      dict(kind="clip", src=v(6927), ss=4.5, dur_src=2.4, dur=2.4, txt=[("ÓLEO NOVO X ÓLEO VELHO", "w"), ("OLHA A DIFERENÇA", "g")]),
+      dict(kind="clip", src=v(6927), ss=9.4, dur_src=2.0, dur=2.0, txt=[("VERMELHINHO: NOVO", "w"), ("ALARANJADO: VELHO", "g")]),
+      dict(kind="clip", src=v(6923), ss=0.2, dur_src=1.9, dur=1.9, txt=[("HYUNDAI IX35", "w"), ("NA STAR", "g")]),
+      dict(kind="clip", src=v(6924), ss=3.0, dur_src=2.0, dur=2.0, txt=[("HAVOLINE ATF", "w"), ("NA MÁQUINA", "g")]),
+      dict(kind="clip", src=v(6923), ss=9.0, dur_src=1.8, dur=1.8, txt=[("E A TROCA DO", "w"), ("ÓLEO DO MOTOR", "g")]),
+      dict(kind="clip", src=v(6927), ss=26.0, dur_src=2.0, dur=2.0, txt=[("NADA ESCONDIDO.", "w"), ("TUDO TRANSPARENTE.", "g")]),
+      dict(kind="clip", src=v(6928), ss=5.0, dur_src=41.0, dur=3.0, txt=[("SERVIÇO FINALIZADO.", "w"), ("DESCENDO DO ELEVADOR", "g")]),
+      dict(kind="clip", src=v(6929), ss=9.0, dur_src=3.4, dur=2.6, txt=[("PRONTO PRO FIM", "w"), ("DE ANO TRANQUILO", "g")]),
+    ]
 c = Image.new("RGB", (W, H), GRAF); logo(c, 240, (W - 240) // 2, 300); d = ImageDraw.Draw(c)
 pill(d, W / 2, 600, "CAMPANHA DE DEZEMBRO", bc(46), GRAF, GOLD, padx=30, pady=12, center=True)
 ctext(d, W, 700, "TROCOU O ÓLEO", bc(120), WHITE); ctext(d, W, 825, "DO CÂMBIO?", bc(120), WHITE)
@@ -49,4 +65,13 @@ ctext(d, W, 1368, "Em até 10x sem juros.", mr(34), (225, 226, 228))
 ctext(d, W, 1450, "AQUI NA STAR A GENTE RESOLVE.", bc(64), WHITE)
 pill(d, W / 2, 1550, f"WHATSAPP  {WA}", bc(60), GRAF, GOLD, padx=36, pady=20, center=True)
 ctext(d, W, 1690, "Estr. dos Bandeirantes, 841", mr(34), MUTED); c.save(f"{WD}/end.png")
-print(montar(C, f"{WD}/end.png", 3.3, "JÁ PASSOU AQUI · {\\c&H0021C3F0&}HYUNDAI IX35", R + "_codigo/audio/trilha_corporativa_m1.mp3", OUT, WD, size=104))
+END = 6.8 if COM_VOZ else 3.3
+res = (montar(C, f"{WD}/end.png", END, "JÁ PASSOU AQUI · {\\c&H0021C3F0&}HYUNDAI IX35", R + "_codigo/audio/trilha_corporativa_m1.mp3", OUT + (".tmp.mp4" if COM_VOZ else ""), WD, size=104)); print(res)
+if COM_VOZ:
+    tot = res[2]
+    fc = (f"[1:a]adelay=0:all=1,loudnorm=I=-16:TP=-2,aresample=48000,apad[v];"
+          f"[2:a]atrim=0:{tot},volume=0.14,afade=t=in:d=0.3,afade=t=out:st={tot-1.2}:d=1.2[m];"
+          f"[v][m]amix=inputs=2:normalize=0:duration=longest,atrim=0:{tot},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    RL.run(["ffmpeg", "-v", "error", "-y", "-i", OUT + ".tmp.mp4", "-i", VOZ, "-stream_loop", "-1", "-i", R + "_codigo/audio/trilha_corporativa_m1.mp3",
+            "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{tot:.2f}", OUT])
+    os.remove(OUT + ".tmp.mp4"); print("voz ok")

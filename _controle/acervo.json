@@ -149,7 +149,12 @@
   "2026-10/lote-2026-10-23/reel_cronos_ramone_v2.mp4 (quadros 8,8 / 10,5 / 12,8 s, faixa 28-68%) (repositório)": "lote-2026-12-10 (produção na nuvem sem o notebook): fundos dos stories bastidor borra 13/12 17h, dica óleo certo 15/12 17h e 10x 17/12 17h",
   "2026-11/lote-2026-11-27/story_0412_1900_pneus.jpg (só a foto, 58% de cima) (repositório)": "lote-2026-12-10 (produção na nuvem sem o notebook): story pneus Crystone 14/12 19h",
   "2026-11/lote-2026-11-20/reel_e_hoje_black_friday.mp4 (0,6 s Fiat Toro; 8,5 s Honda Fit; 16 s máquina) (repositório)": "lote-2026-12-10 (produção na nuvem sem o notebook): stories Já passou aqui · Fiat Toro 15/12, Honda Fit 17/12 e campanha 16/12 19h (Toro e Fit de novo só a partir de 29 e 31/12)",
-  "2026-11/lote-2026-11-15/reel_dica_mercedes_black.mp4 (4 s, parte de cima) (repositório)": "lote-2026-12-10 (produção na nuvem sem o notebook): story Já passou aqui · Mercedes-Benz 16/12 (Mercedes de novo só a partir de 30/12)"
+  "2026-11/lote-2026-11-15/reel_dica_mercedes_black.mp4 (4 s, parte de cima) (repositório)": "lote-2026-12-10 (produção na nuvem sem o notebook): story Já passou aqui · Mercedes-Benz 16/12 (Mercedes de novo só a partir de 30/12)",
+  "2026-11/lote-2026-11-27/reel_cortes_cambio_tokyo_sem_audio.mp4 (closes 1,0 / 4,6 / 5,6 / 6,0 / 7,0 / 7,6 / 9,2 s) (repositório)": "lote-2026-12-11 (produção na nuvem sem o notebook): reel Quanto custa (feed 18/12 16h10) e stories 18/12 11h50 dica vazamento e 19h00 manda o modelo; só closes, nenhum carro identificável",
+  "2026-10/lote-2026-10-28/reel_renegade_preventiva.mp4 (faixa do meio 33,5 s funil e 35 s visor) (repositório)": "lote-2026-12-11 (produção na nuvem sem o notebook): reel Quanto custa 18/12",
+  "2026-10/lote-2026-10-23/reel_cronos_ramone_v2.mp4 (faixa do meio 9 s cárter) (repositório)": "lote-2026-12-11 (produção na nuvem sem o notebook): reel Quanto custa 18/12",
+  "2026-11/lote-2026-11-20/reel_e_hoje_black_friday.mp4 (18 s máquina Höche, faixa 21% a 62%) (repositório)": "lote-2026-12-11 (produção na nuvem sem o notebook): reel Quanto custa 18/12",
+  "2026-12/lote-2026-12-05/reel_ar_gratis_dezembro.mp4 (5,3 s Fernando com os sprays) (repositório)": "lote-2026-12-11 (produção na nuvem sem o notebook): reel Quanto custa 18/12"
  },
  "regras": [
   "JPGs com nome em UUID dentro de Câmbio Automático_ costumam ter figurinhas antigas do Instagram por cima (\"Parcelamos em até 10x\", nome do carro): prefira o HEIC da mesma pasta; use o JPG só se não houver alternativa e se dá para recortar sem as figurinhas.",
@@ -1901,5 +1906,5 @@
   "Anúncio Star/Câmbio Automático_/Vídeos_/IMG_2188.MOV": "BRUTO (48,5 s, 4K) do depoimento do Alexandre com o Fernando na frente da parede STAR ÓLEO, Hyundai branco: mesmo cliente do reel do lote2 (JÁ USADO, não repostar)",
   "Anúncio Star/Pneus Crystone/IMG_0286.HEIC": "pneu Crystone 215/65R16 de pé com a etiqueta (pneu remold), prateleira de pneus ao fundo"
  },
- "ultima_verificacao": "10/12/2026 12h30 (Brasília): produção na nuvem SEM o notebook (nenhuma ferramenta do computador na sessão); pasta não verificada."
+ "ultima_verificacao": "11/12/2026 21h20 (Brasília): produção na nuvem SEM o notebook (nenhuma ferramenta do computador na sessão); pasta não verificada."
 }

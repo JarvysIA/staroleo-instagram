@@ -168,7 +168,9 @@
     "2026-10/lote-2026-10-23/reel_cronos_ramone_v2.mp4 (0 a 2,3 s filtro sujo, faixa 28% a 68%) (repositório) [trends 14/12]": "trends 14/12: reel \"Segundo um estudo que eu acabei de inventar\" 21/12 07h10",
     "2026-12/lote-2026-12-08/reel_peugeot2008_ja_passou_voz.mp4 (Mobil no funil 7,4 s) (repositório) [trends 14/12]": "trends 14/12: reel \"Segundo um estudo que eu acabei de inventar\" 21/12 07h10; trends 14/12: reel \"Parem de pedir pro Papai Noel\" 24/12 16h10",
     "2026-12/lote-2026-12-08/reel_ix35_ja_passou_voz.mp4 (visor 13,0 s) (repositório) [trends 14/12]": "trends 14/12: reel \"Parem de pedir pro Papai Noel\" 24/12 16h10",
-    "2026-11/fontes/trend_papai_noel/carta.jpg (cena de IA já paga, pedido escrito na carta) (repositório) [trends 14/12]": "trends 14/12: reel \"Parem de pedir pro Papai Noel\" 24/12 16h10"
+    "2026-11/fontes/trend_papai_noel/carta.jpg (cena de IA já paga, pedido escrito na carta) (repositório) [trends 14/12]": "trends 14/12: reel \"Parem de pedir pro Papai Noel\" 24/12 16h10",
+    "2026-12/lote-2026-12-08/reel_peugeot2008_ja_passou_voz.mp4 4,5 s (repositório, close sob o carro) [lote-2026-12-14]": "lote-2026-12-14: fundo do story dica rápida \"Parou no semáforo?\" 21/12 11h50",
+    "2026-12/lote-2026-12-07/reel_creta_ja_passou.mp4 0,3 s (repositório, óleo caindo no balde) [lote-2026-12-14]": "lote-2026-12-14: fundo do story \"Faltam 10 dias\" 21/12 17h00"
   },
   "regras": [
     "JPGs com nome em UUID dentro de Câmbio Automático_ costumam ter figurinhas antigas do Instagram por cima (\"Parcelamos em até 10x\", nome do carro): prefira o HEIC da mesma pasta; use o JPG só se não houver alternativa e se dá para recortar sem as figurinhas.",
@@ -1920,5 +1922,5 @@
     "Anúncio Star/Câmbio Automático_/Vídeos_/IMG_2188.MOV": "BRUTO (48,5 s, 4K) do depoimento do Alexandre com o Fernando na frente da parede STAR ÓLEO, Hyundai branco: mesmo cliente do reel do lote2 (JÁ USADO, não repostar)",
     "Anúncio Star/Pneus Crystone/IMG_0286.HEIC": "pneu Crystone 215/65R16 de pé com a etiqueta (pneu remold), prateleira de pneus ao fundo"
   },
-  "ultima_verificacao": "12/12/2026 21h20 (Brasília): produção na nuvem SEM o notebook (nenhuma ferramenta do computador na sessão); pasta não verificada."
+  "ultima_verificacao": "2026-12-14 09h50 (produção diária na nuvem; pasta NÃO verificada: o pedido de acesso à pasta falhou porque o app Claude não estava aberto no notebook)"
 }

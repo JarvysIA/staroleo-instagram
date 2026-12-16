@@ -22,7 +22,7 @@ DADOS = dict(
     cards=("CARTEIRA ASSINADA", "ESCALA 5X2", "PASSAGEM"),
     requisitos=("Saber borracharia, balancear e trocar óleo de motor", "Saber dirigir (obrigatório)"),
     diferencial=("Diferencial: trocar óleo de câmbio", "automático na máquina"),
-    horario=(("SEG A SEX", "8h às 17h ou 9h às 18h, com 1 folga"), ("SÁBADO", "8h às 14h, com 1 folga no mês")),
+    horario=(("SEG A SEX", "8h às 17h"), ("SÁBADO", "8h às 14h")),
     cta="ENVIE SEU CURRÍCULO PELO WHATSAPP", fone="(21) 97254-0805",
     endereco="Estr. dos Bandeirantes, 841 · Taquara · Rio de Janeiro",
 )

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Arte de contratação: 1 vaga de borracheiro (dez/2026). Feed 1080x1350 e story 1080x1920.
+"""Arte de contratação: vaga de alinhador (dez/2026). Feed 1080x1350 e story 1080x1920.
 
-Uso:  python3 _codigo/referencia/vaga_borracheiro.py
-Gera: 2026-12/vaga/vaga_borracheiro_feed.jpg e vaga_borracheiro_story.jpg
+Uso:  python3 _codigo/referencia/vaga_alinhador.py
+Gera: 2026-12/vaga/vaga_alinhador_feed.jpg e vaga_alinhador_story.jpg
 Para outra vaga, troque os textos no bloco DADOS.
 """
 import os, sys
@@ -16,11 +16,11 @@ FOTO = os.path.join(RAIZ, "site", "cambio", "c4_maquina_elevador.jpg")
 CARD = (30, 32, 36)
 
 DADOS = dict(
-    selo="ESTAMOS CONTRATANDO", cargo="BORRACHEIRO", vagas=None,   # ex.: "1 VAGA" mostra a caixa no canto de cima
-    resumo="ALINHAMENTO · BALANCEAMENTO · TROCA DE ÓLEO",
+    selo="ESTAMOS CONTRATANDO", cargo="ALINHADOR", vagas=None,   # ex.: "1 VAGA" mostra a caixa no canto de cima
+    resumo="BORRACHARIA · BALANCEAMENTO · TROCA DE ÓLEO",
     destaque=("SALÁRIO FIXO + ATÉ 20%", "de premiação por meta"),
     cards=("CARTEIRA ASSINADA", "ESCALA 5X2", "PASSAGEM"),
-    requisitos=("Saber alinhar, balancear e trocar óleo de motor", "Saber dirigir (obrigatório)"),
+    requisitos=("Saber borracharia, balancear e trocar óleo de motor", "Saber dirigir (obrigatório)"),
     diferencial=("Diferencial: trocar óleo de câmbio", "automático na máquina"),
     horario=(("SEG A SEX", "8h às 17h ou 9h às 18h, com 1 folga"), ("SÁBADO", "8h às 14h, com 1 folga no mês")),
     cta="ENVIE SEU CURRÍCULO PELO WHATSAPP", fone="(21) 97254-0805",
@@ -68,12 +68,12 @@ def vaga(W, H, out, oy=0, foto_h=500):
     # Título
     y = oy + 38 + lh + 22
     y = pill(d, M, y, D["selo"], bc(50), GRAF, GOLD, padx=26, pady=12)
-    s = 196
+    s = 204
     while d.textlength(D["cargo"], font=bc(s)) > L: s -= 2
     d.text((M - 4, y - s * 0.13), D["cargo"], font=bc(s), fill=WHITE); y += round(s * 0.93)
     s2 = 52
     while d.textlength(D["resumo"], font=bcb(s2)) > L: s2 -= 1
-    d.text((M, y), D["resumo"], font=bcb(s2), fill=GOLD); y += s2 + 30
+    d.text((M, y), D["resumo"], font=bcb(s2), fill=GOLD); y += s2 + 24
 
     # O que a Star oferece: destaque dourado + três cartões
     hd = 132; d.rounded_rectangle((M, y, W - M, y + hd), radius=14, fill=GOLD)
@@ -82,7 +82,7 @@ def vaga(W, H, out, oy=0, foto_h=500):
     for i, t in enumerate(D["cards"]):
         x0 = M + i * (cw + 14); d.rounded_rectangle((x0, y, x0 + cw, y + hc), radius=12, fill=CARD, outline=GOLD, width=3)
         d.text((x0 + (cw - d.textlength(t, font=f)) / 2, y + 17), t, font=f, fill=WHITE)
-    y += hc + 26
+    y += hc + 20
 
     # Requisitos
     d.text((M, y), "O QUE PRECISA", font=bcb(38), fill=GOLD); y += 50
@@ -108,5 +108,5 @@ def vaga(W, H, out, oy=0, foto_h=500):
     c.save(out, quality=93); return out, y, limite
 
 if __name__ == "__main__":
-    print(vaga(1080, 1350, os.path.join(SAIDA, "vaga_borracheiro_feed.jpg")))
-    print(vaga(1080, 1920, os.path.join(SAIDA, "vaga_borracheiro_story.jpg"), oy=235, foto_h=560))
+    print(vaga(1080, 1350, os.path.join(SAIDA, "vaga_alinhador_feed.jpg")))
+    print(vaga(1080, 1920, os.path.join(SAIDA, "vaga_alinhador_story.jpg"), oy=235, foto_h=560))

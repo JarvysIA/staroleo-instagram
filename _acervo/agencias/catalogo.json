@@ -1,0 +1,53 @@
+{
+  "origem": "Copiado em 18/12/2026 das pastas compartilhadas das agências (Lure Digital, Kainos, brazucazx) para o Drive do Fernando (Meu Drive/Star Óleo · Acervo das agências) e convertido aqui em 1080x1920, 30 fps, bt709 (cor do iPhone já aplicada nos brutos).",
+  "regras": [
+    "Editados já foram publicados no perfil pelas agências: NÃO repostar inteiro. Servem como anúncio (Meta) com o ok do Fernando, ou trechos curtos de b-roll / prova social.",
+    "Nada marcado ATENCAO sem ler a nota.",
+    "Números falados pelo Fernando nos vídeos antigos não batem entre si (40 mil km x 50 mil km ou 4 anos; prejuízo de 15 mil x 20 mil): não usar esses números em peça nova sem o Fernando confirmar.",
+    "'Avaliação/diagnóstico gratuito' (2025-10) ainda não confirmado para hoje: não usar sem o ok do Fernando.",
+    "'Melhor preço da região' nunca (comparação sem prova).",
+    "Fachada/parede com o telefone fixo: não mostrar nítida.",
+    "Registrar uso em _controle/acervo.json (usados) com o caminho _acervo/agencias/..."
+  ],
+  "brutos": {
+    "maquina_hoche_nova_1.mp4": "2025-10, máquina Höche nova na recepção, câmera girando (b-roll, sem fala)",
+    "maquina_hoche_nova_2.mp4": "2025-10, máquina Höche com a maleta aberta, giro (b-roll)",
+    "maquina_hoche_detalhe.mp4": "2025-10, detalhe do painel e mangueiras da Höche (b-roll)",
+    "kit_adaptadores_1.mp4": "2025-10, maleta de adaptadores da máquina (um para cada câmbio) (b-roll)",
+    "kit_adaptadores_2.mp4": "2025-10, maleta de adaptadores, outro ângulo (b-roll)",
+    "visor_oleo_velho_novo.mp4": "2025-11, 26,7 s, visor da máquina com fluido velho x novo, close ótimo para 'troca completa' (b-roll, só trilha)",
+    "oficina_ampla_elevadores.mp4": "2025-10, giro da oficina com elevadores e a parede STAR ÓLEO (conferir se o fixo aparece)",
+    "oficina_carro_elevador.mp4": "2025-10, SUV escuro no elevador com mecânicos embaixo, parede STAR ao fundo (placa aparece: borrar)",
+    "mecanico_embaixo_carro.mp4": "2025-10, mecânico chegando embaixo do carro no elevador (b-roll)",
+    "mecanico_protetor_carter_1.mp4": "2025-10, mecânico (rosto) soltando o protetor embaixo do carro",
+    "mecanico_protetor_carter_2.mp4": "2025-10, mãos soltando o protetor embaixo do carro (b-roll)",
+    "c4_preto_area_pneus.mp4": "2025-10, Citroën C4 hatch preto na área de pneus Goodyear (2 s; placa aparece)",
+    "fernando_fala_prejuizo_20mil.mp4": "2025-10, Fernando na recepção com a máquina e os óleos: 'Você tem carro com câmbio automático? Então evite prejuízo de até 20 mil reais...' (ATENCAO número não confirmado)",
+    "fernando_fala_40milkm.mp4": "2025-10, 'A troca deve ser realizada a cada 40 mil km ou de acordo com o manual do fabricante' (ATENCAO: outro vídeo diz 50 mil km ou 4 anos)",
+    "fernando_fala_avaliacao_gratis.mp4": "2025-10, 'Você sabe como está a saturação do óleo do seu câmbio? Aqui na Star nós fazemos a avaliação totalmente gratuita...' (ATENCAO oferta não confirmada hoje)",
+    "fernando_fala_revisao_pergunta.mp4": "2025-10, 'Seu carro está precisando de revisão?' (gancho curto)",
+    "fernando_fala_revisao_completa.mp4": "2025-10, 17 s, lista de serviços: câmbio, motor, arrefecimento, pneus, suspensão, alinhamento, balanceamento, freios (bom para institucional)",
+    "fernando_fala_equipamentos_cta.mp4": "2025-10, 'equipamentos de última geração, profissionais qualificados, agilidade e transparência. Clique no botão abaixo...' (cortar o 'clique no botão abaixo')",
+    "fernando_fala_regiao_ATENCAO.mp4": "2025-10, Fernando entrando na loja: cita Jacarepaguá, Barra e Recreio. ATENCAO regra do bairro: usar sem o áudio ou só com ok do Fernando",
+    "fernando_fala_sala_espera_cta.mp4": "2025-10, na oficina: 'sala de espera climatizada, transparência, produtos de qualidade, pertinho de você. Clique aqui e agende sua revisão' (parede com o fixo no alto: conferir)",
+    "equipe_fachada_ATENCAO_fixo.mp4": "2026-08, equipe toda de braços cruzados na frente da parede STAR (sem fala útil). ATENCAO: a faixa amarela da parede tem telefones; cortar o alto"
+  },
+  "editados": {
+    "depoimento_leandro_corolla.mp4": "2026-11 (brazucazx), 45,8 s, cliente Leandro (Corolla): pesquisou, confiança, sem pegadinha no orçamento, 'teve desconto', 'indico'. Prova social forte para anúncio.",
+    "depoimento_anderson.mp4": "2026-07 (brazucazx), 38,7 s, cliente Anderson: achou pela internet/Instagram, 'atendimento excelente, trabalho excelente, tiraram minhas dúvidas'.",
+    "depoimento_ricardo_cronos.mp4": "2026-08 (brazucazx), 32 s, cliente Ricardo (Cronos), 2ª troca: outra loja fez troca parcial, 'nem todo lugar que tem a máquina tem o conhecimento'.",
+    "institucional_maquina_porque.mp4": "2025-12 (Kainos), 42 s, Fernando explica por que a troca tem que ser na máquina (100%, sem contaminação), 'máquina especializada, scanner, óleos e filtros'. Ótimo para anúncio.",
+    "sintomas_troca_cambio.mp4": "2026-05 (brazucazx), 38 s, sintomas (tremendo, zunindo, patinando), Motul, especialistas. ATENCAO cita '50 mil km ou 4 anos' e 'prejuízo de até 15 mil'.",
+    "3_dicas_cambio.mp4": "2026-07 (brazucazx), 42 s, 3 dicas: troca completa com filtros, máquina sem contaminação, óleo homologado. Termina com 'siga nosso Instagram'.",
+    "honda_cvt_filtros.mp4": "2026-05 (brazucazx), 28 s, Honda CVT (Fit, Civic, HR-V): trocar óleo e os dois filtros.",
+    "mercedes_cambio.mp4": "2026-05 (brazucazx), 22,7 s, Mercedes branca no elevador, importados, 10x.",
+    "bmw_cambio_ATENCAO_melhor_preco.mp4": "2025-12 (Kainos), 14,7 s, BMW X1. ATENCAO fala 'melhor preço da região': não usar o áudio.",
+    "crv_vazamento_cambio.mp4": "2026-03, CR-V com vazamento + troca com filtro, Mobil ATF. JÁ USADO no reel de 06/12.",
+    "subaru_impreza_caixa_nova.mp4": "2026-03 (brazucazx), 40 s, Subaru Impreza 2010: caixa nova + troca do óleo do câmbio + motor."
+  },
+  "nao_trazidos": {
+    "Lure 2025-11 a 2026-03 (Star 1F/1s/2F/3F...)": "anúncios antigos da Lure; quase todos com a fachada e o fixo; Alexandre, João, Lúcio e café com leite JÁ USADOS.",
+    "brazucazx Star - vídeos (humor, memes, trends de 2026)": "publicados pela agência; só referência de formato.",
+    "Copy STAR e Star Serviços Automotivos (Docs do Vilson)": "biblioteca de textos de anúncio sobre câmbio; ver claude/star-acervo-agencias.md"
+  }
+}

@@ -3,11 +3,13 @@
   "regras": [
     "Editados já foram publicados no perfil pelas agências: NÃO repostar inteiro. Servem como anúncio (Meta) com o ok do Fernando, ou trechos curtos de b-roll / prova social.",
     "Nada marcado ATENCAO sem ler a nota.",
-    "Números falados pelo Fernando nos vídeos antigos não batem entre si (40 mil km x 50 mil km ou 4 anos; prejuízo de 15 mil x 20 mil): não usar esses números em peça nova sem o Fernando confirmar.",
-    "'Avaliação/diagnóstico gratuito' (2025-10) ainda não confirmado para hoje: não usar sem o ok do Fernando.",
+    "Intervalo (Fernando, 18/12/2026): carro com filtro embarcado a cada 40 mil km; carro com acesso à troca do filtro a cada 50 mil km. '4 anos' não confirmado.",
+    "Avaliação do óleo do câmbio totalmente gratuita: VALE (Fernando, 18/12/2026).",
+    "Prejuízo: '15 a 20 mil reais, varia de acordo com o carro' (Fernando, 18/12/2026); nunca um número só como certeza.",
     "'Melhor preço da região' nunca (comparação sem prova).",
     "Fachada/parede com o telefone fixo: não mostrar nítida.",
-    "Registrar uso em _controle/acervo.json (usados) com o caminho _acervo/agencias/..."
+    "Registrar uso em _controle/acervo.json (usados) com o caminho _acervo/agencias/...",
+    "brazucazx continua produzindo para a Star (posts direto no app): não repetir assunto de humor/meme/trend dele."
   ],
   "brutos": {
     "maquina_hoche_nova_1.mp4": "2025-10, máquina Höche nova na recepção, câmera girando (b-roll, sem fala)",
@@ -22,9 +24,9 @@
     "mecanico_protetor_carter_1.mp4": "2025-10, mecânico (rosto) soltando o protetor embaixo do carro",
     "mecanico_protetor_carter_2.mp4": "2025-10, mãos soltando o protetor embaixo do carro (b-roll)",
     "c4_preto_area_pneus.mp4": "2025-10, Citroën C4 hatch preto na área de pneus Goodyear (2 s; placa aparece)",
-    "fernando_fala_prejuizo_20mil.mp4": "2025-10, Fernando na recepção com a máquina e os óleos: 'Você tem carro com câmbio automático? Então evite prejuízo de até 20 mil reais...' (ATENCAO número não confirmado)",
-    "fernando_fala_40milkm.mp4": "2025-10, 'A troca deve ser realizada a cada 40 mil km ou de acordo com o manual do fabricante' (ATENCAO: outro vídeo diz 50 mil km ou 4 anos)",
-    "fernando_fala_avaliacao_gratis.mp4": "2025-10, 'Você sabe como está a saturação do óleo do seu câmbio? Aqui na Star nós fazemos a avaliação totalmente gratuita...' (ATENCAO oferta não confirmada hoje)",
+    "fernando_fala_prejuizo_20mil.mp4": "2025-10, 'evite prejuízo de até 20 mil reais...' LIBERADO com 'varia de acordo com o carro' no texto/legenda",
+    "fernando_fala_40milkm.mp4": "2025-10, 'a cada 40 mil km ou de acordo com o manual': só em peça sobre carro com FILTRO EMBARCADO (com acesso ao filtro é 50 mil km)",
+    "fernando_fala_avaliacao_gratis.mp4": "2025-10, 'Aqui na Star nós fazemos a avaliação totalmente gratuita...' LIBERADO (avaliação grátis vale, 18/12/2026)",
     "fernando_fala_revisao_pergunta.mp4": "2025-10, 'Seu carro está precisando de revisão?' (gancho curto)",
     "fernando_fala_revisao_completa.mp4": "2025-10, 17 s, lista de serviços: câmbio, motor, arrefecimento, pneus, suspensão, alinhamento, balanceamento, freios (bom para institucional)",
     "fernando_fala_equipamentos_cta.mp4": "2025-10, 'equipamentos de última geração, profissionais qualificados, agilidade e transparência. Clique no botão abaixo...' (cortar o 'clique no botão abaixo')",
@@ -37,7 +39,7 @@
     "depoimento_anderson.mp4": "2026-07 (brazucazx), 38,7 s, cliente Anderson: achou pela internet/Instagram, 'atendimento excelente, trabalho excelente, tiraram minhas dúvidas'.",
     "depoimento_ricardo_cronos.mp4": "2026-08 (brazucazx), 32 s, cliente Ricardo (Cronos), 2ª troca: outra loja fez troca parcial, 'nem todo lugar que tem a máquina tem o conhecimento'.",
     "institucional_maquina_porque.mp4": "2025-12 (Kainos), 42 s, Fernando explica por que a troca tem que ser na máquina (100%, sem contaminação), 'máquina especializada, scanner, óleos e filtros'. Ótimo para anúncio.",
-    "sintomas_troca_cambio.mp4": "2026-05 (brazucazx), 38 s, sintomas (tremendo, zunindo, patinando), Motul, especialistas. ATENCAO cita '50 mil km ou 4 anos' e 'prejuízo de até 15 mil'.",
+    "sintomas_troca_cambio.mp4": "2026-05 (brazucazx), 38 s, sintomas, Motul, especialistas. Cita '50 mil km ou 4 anos' ('4 anos' não confirmado) e 'prejuízo de até 15 mil' (ok com 'varia de acordo com o carro').",
     "3_dicas_cambio.mp4": "2026-07 (brazucazx), 42 s, 3 dicas: troca completa com filtros, máquina sem contaminação, óleo homologado. Termina com 'siga nosso Instagram'.",
     "honda_cvt_filtros.mp4": "2026-05 (brazucazx), 28 s, Honda CVT (Fit, Civic, HR-V): trocar óleo e os dois filtros.",
     "mercedes_cambio.mp4": "2026-05 (brazucazx), 22,7 s, Mercedes branca no elevador, importados, 10x.",

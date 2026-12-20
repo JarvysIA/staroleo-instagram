@@ -185,7 +185,14 @@
   "Anúncio Star/Tudo até Outubro 26/IMG_3969.MOV": "lote-2026-12-16 reel/anúncio Jeep radiador de óleo (2026-12/lote-2026-12-16/reel_jeep_radiador.mp4): 3303 0-7,94 s e 7,94-11,6 s; 3969 9,5-18,5 s; finais com a fachada e o fixo NÃO usados · lote-2026-12-18: o mesmo reel também vai no FEED orgânico de 25/12 16h10 (rascunho 6b2537a218f908a548d81356)",
   "repositorio:2026-12/fontes/carro_1216/foto_filtro_novo_velho.jpg": "lote-2026-12-18 fundo do story faltam 6 dias (25/12 19h00)",
   "repositorio:2026-12/lote-2026-12-07/reel_creta_ja_passou.mp4": "lote-2026-12-18 quadro 9,6 s (story Já passou aqui · Hyundai Creta, 26/12 11h50; Creta de novo só a partir de 09/01) e 0,5 s (fundo do faltam 4 dias, 27/12 19h00)",
-  "repositorio:2026-12/lote-2026-12-16/reel_pajero_ja_passou_voz.mp4": "lote-2026-12-18 quadros 18,4 s visor (story preço e garantia 26/12 19h00) e 7,5 s óleo pingando (dica da ré 27/12 11h50)"
+  "repositorio:2026-12/lote-2026-12-16/reel_pajero_ja_passou_voz.mp4": "lote-2026-12-18 quadros 18,4 s visor (story preço e garantia 26/12 19h00) e 7,5 s óleo pingando (dica da ré 27/12 11h50)",
+  "_acervo/agencias/brutos/fernando_fala_avaliacao_gratis.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): fala real do Fernando 1,55 a 8,55 s com legenda do Scribe (sem o \"Entre em contato conosco\")",
+  "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,4 a 5,2 s visor NOVO x USADO",
+  "_acervo/agencias/brutos/kit_adaptadores_1.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,2 a 3,7 s",
+  "_acervo/agencias/brutos/mecanico_protetor_carter_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 1,2 a 4,5 s mãos soltando o protetor",
+  "_acervo/agencias/brutos/maquina_hoche_nova_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,3 a 5,6 s",
+  "_acervo/agencias/brutos/maquina_hoche_detalhe.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 5,2 s",
+  "_acervo/agencias/brutos/kit_adaptadores_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 2,4 s"
  },
  "regras": [
   "JPGs com nome em UUID dentro de Câmbio Automático_ costumam ter figurinhas antigas do Instagram por cima (\"Parcelamos em até 10x\", nome do carro): prefira o HEIC da mesma pasta; use o JPG só se não houver alternativa e se dá para recortar sem as figurinhas.",
@@ -1937,5 +1944,5 @@
   "Anúncio Star/Câmbio Automático_/Vídeos_/IMG_2188.MOV": "BRUTO (48,5 s, 4K) do depoimento do Alexandre com o Fernando na frente da parede STAR ÓLEO, Hyundai branco: mesmo cliente do reel do lote2 (JÁ USADO, não repostar)",
   "Anúncio Star/Pneus Crystone/IMG_0286.HEIC": "pneu Crystone 215/65R16 de pé com a etiqueta (pneu remold), prateleira de pneus ao fundo"
  },
- "ultima_verificacao": "2026-12-18 10h40: pasta NÃO verificada (pedido de acesso falhou: janela do app Claude indisponível no notebook)"
+ "ultima_verificacao": "2026-12-20 10h45: pasta NÃO verificada (pedido de acesso falhou: janela do app Claude indisponível no notebook)"
 }

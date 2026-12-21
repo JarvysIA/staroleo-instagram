@@ -195,7 +195,14 @@
   "_acervo/agencias/brutos/kit_adaptadores_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 2,4 s",
   "_acervo/agencias/brutos/maquina_hoche_nova_1.mp4": "trends 21/12 reel \"Pra onde foi todo o seu dinheiro?\" (feed 30/12 16h10): 0,3 a 2,1 s",
   "_acervo/agencias/brutos/mecanico_embaixo_carro.mp4": "trends 21/12 reel \"Pra onde foi todo o seu dinheiro?\" (feed 30/12 16h10): 0 a 1,8 s",
-  "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4#trends1221": "trends 21/12: régua de litros 10 a 11,8 s no reel \"Pra onde foi todo o seu dinheiro?\" (30/12) e quadro de 1,0 s (FLUIDO USADO) no carrossel \"Coisas que o seu câmbio deixa em 2026\" (31/12)"
+  "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4#trends1221": "trends 21/12: régua de litros 10 a 11,8 s no reel \"Pra onde foi todo o seu dinheiro?\" (30/12) e quadro de 1,0 s (FLUIDO USADO) no carrossel \"Coisas que o seu câmbio deixa em 2026\" (31/12)",
+  "_acervo/agencias/editados/depoimento_anderson.mp4": "lote-2026-12-21 reel prova social (feed 28/12 16h10): 19,45-21,85 s e 24,85-31,45 s (trechos curtos, legenda da agência)",
+  "_acervo/agencias/editados/depoimento_leandro_corolla.mp4": "lote-2026-12-21 reel prova social (feed 28/12 16h10): 28,75-33,75 s (sem o 'teve um bom desconto')",
+  "_acervo/agencias/editados/subaru_impreza_caixa_nova.mp4": "lote-2026-12-21 story 'Já passou aqui · Subaru Impreza' (28/12 11h50): quadro de 7,0 s. Subaru de novo só a partir de 11/01",
+  "_acervo/agencias/brutos/kit_adaptadores_2.mp4#1221": "lote-2026-12-21 fundo do story 'Faltam 3 dias' (28/12 19h00): quadro 4,5 s",
+  "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4#1221": "lote-2026-12-21 reel prova social: 14 a 20,7 s",
+  "_acervo/agencias/brutos/kit_adaptadores_1.mp4#1221": "lote-2026-12-21 reel prova social: 3,0 a 6,0 s",
+  "_acervo/agencias/brutos/mecanico_protetor_carter_2.mp4#1221": "lote-2026-12-21 reel prova social: 2,4 a 5,5 s"
  },
  "regras": [
   "JPGs com nome em UUID dentro de Câmbio Automático_ costumam ter figurinhas antigas do Instagram por cima (\"Parcelamos em até 10x\", nome do carro): prefira o HEIC da mesma pasta; use o JPG só se não houver alternativa e se dá para recortar sem as figurinhas.",
@@ -1947,5 +1954,5 @@
   "Anúncio Star/Câmbio Automático_/Vídeos_/IMG_2188.MOV": "BRUTO (48,5 s, 4K) do depoimento do Alexandre com o Fernando na frente da parede STAR ÓLEO, Hyundai branco: mesmo cliente do reel do lote2 (JÁ USADO, não repostar)",
   "Anúncio Star/Pneus Crystone/IMG_0286.HEIC": "pneu Crystone 215/65R16 de pé com a etiqueta (pneu remold), prateleira de pneus ao fundo"
  },
- "ultima_verificacao": "2026-12-20 10h45: pasta NÃO verificada (pedido de acesso falhou: janela do app Claude indisponível no notebook)"
+ "ultima_verificacao": "2026-12-21 10h40: pasta do notebook NÃO verificada (pedido de acesso falhou: janela do app Claude indisponível)"
 }

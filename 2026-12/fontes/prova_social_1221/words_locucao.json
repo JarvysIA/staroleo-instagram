@@ -1,0 +1,314 @@
+[
+  {
+    "text": "[energetic,",
+    "type": "word",
+    "start": 0,
+    "end": 0.047
+  },
+  {
+    "text": "confident,",
+    "type": "word",
+    "start": 0.056,
+    "end": 0.085
+  },
+  {
+    "text": "upbeat",
+    "type": "word",
+    "start": 0.094,
+    "end": 0.113
+  },
+  {
+    "text": "pace]",
+    "type": "word",
+    "start": 0.122,
+    "end": 0.141
+  },
+  {
+    "text": "É",
+    "type": "word",
+    "start": 0.151,
+    "end": 0.16
+  },
+  {
+    "text": "isso",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.64
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 0.667,
+    "end": 0.693
+  },
+  {
+    "text": "gente",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.96
+  },
+  {
+    "text": "ouve",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.2
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+  },
+  {
+    "text": "quem",
+    "type": "word",
+    "start": 1.387,
+    "end": 1.44
+  },
+  {
+    "text": "passa",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.84
+  },
+  {
+    "text": "aqui.",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.36
+  },
+  {
+    "text": "Troca",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.96
+  },
+  {
+    "text": "completa",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.68
+  },
+  {
+    "text": "do",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.76
+  },
+  {
+    "text": "óleo",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.08
+  },
+  {
+    "text": "do",
+    "type": "word",
+    "start": 4.12,
+    "end": 4.16
+  },
+  {
+    "text": "câmbio",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.533
+  },
+  {
+    "text": "automático,",
+    "type": "word",
+    "start": 4.667,
+    "end": 5.16
+  },
+  {
+    "text": "feita",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.52
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 5.64,
+    "end": 5.76
+  },
+  {
+    "text": "máquina,",
+    "type": "word",
+    "start": 5.84,
+    "end": 6.453
+  },
+  {
+    "text": "com",
+    "type": "word",
+    "start": 6.507,
+    "end": 6.56
+  },
+  {
+    "text": "quem",
+    "type": "word",
+    "start": 6.613,
+    "end": 6.72
+  },
+  {
+    "text": "entende.",
+    "type": "word",
+    "start": 6.84,
+    "end": 7.627
+  },
+  {
+    "text": "Em",
+    "type": "word",
+    "start": 7.653,
+    "end": 7.68
+  },
+  {
+    "text": "até",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.12
+  },
+  {
+    "text": "dez",
+    "type": "word",
+    "start": 8.16,
+    "end": 8.4
+  },
+  {
+    "text": "vezes",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.8
+  },
+  {
+    "text": "sem",
+    "type": "word",
+    "start": 8.92,
+    "end": 9.04
+  },
+  {
+    "text": "juros.",
+    "type": "word",
+    "start": 9.08,
+    "end": 9.72
+  },
+  {
+    "text": "E",
+    "type": "word",
+    "start": 9.76,
+    "end": 9.84
+  },
+  {
+    "text": "até",
+    "type": "word",
+    "start": 9.92,
+    "end": 10.08
+  },
+  {
+    "text": "trinta",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.4
+  },
+  {
+    "text": "e",
+    "type": "word",
+    "start": 10.44,
+    "end": 10.48
+  },
+  {
+    "text": "um",
+    "type": "word",
+    "start": 10.52,
+    "end": 10.56
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 10.64,
+    "end": 10.72
+  },
+  {
+    "text": "dezembro,",
+    "type": "word",
+    "start": 10.8,
+    "end": 11.32
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 11.36,
+    "end": 11.4
+  },
+  {
+    "text": "higienização",
+    "type": "word",
+    "start": 11.44,
+    "end": 12.16
+  },
+  {
+    "text": "do",
+    "type": "word",
+    "start": 12.2,
+    "end": 12.24
+  },
+  {
+    "text": "ar-condicionado",
+    "type": "word",
+    "start": 12.28,
+    "end": 13.04
+  },
+  {
+    "text": "sai",
+    "type": "word",
+    "start": 13.12,
+    "end": 13.28
+  },
+  {
+    "text": "grátis.",
+    "type": "word",
+    "start": 13.36,
+    "end": 14.2
+  },
+  {
+    "text": "Aqui",
+    "type": "word",
+    "start": 14.24,
+    "end": 14.48
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 14.52,
+    "end": 14.56
+  },
+  {
+    "text": "Star",
+    "type": "word",
+    "start": 14.72,
+    "end": 15.04
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 15.08,
+    "end": 15.12
+  },
+  {
+    "text": "gente",
+    "type": "word",
+    "start": 15.2,
+    "end": 15.44
+  },
+  {
+    "text": "resolve.",
+    "type": "word",
+    "start": 15.76,
+    "end": 16.32
+  }
+]

@@ -18,7 +18,7 @@
     "kit_adaptadores_1.mp4": "2025-10, maleta de adaptadores da máquina (um para cada câmbio) (b-roll)",
     "kit_adaptadores_2.mp4": "2025-10, maleta de adaptadores, outro ângulo (b-roll)",
     "visor_oleo_velho_novo.mp4": "2025-11, 26,7 s, visor da máquina com fluido velho x novo, close ótimo para 'troca completa' (b-roll, só trilha)",
-    "oficina_ampla_elevadores.mp4": "2025-10, giro da oficina com elevadores e a parede STAR ÓLEO (conferir se o fixo aparece)",
+    "oficina_ampla_elevadores.mp4": "2025-10, giro da oficina com elevadores e a parede STAR ÓLEO. ATENCAO: a partir de ~5 s aparece o telefone FIXO na faixa amarela: usar só até ~1 s (antes da parede) ou não usar.",
     "oficina_carro_elevador.mp4": "2025-10, SUV escuro no elevador com mecânicos embaixo, parede STAR ao fundo (placa aparece: borrar)",
     "mecanico_embaixo_carro.mp4": "2025-10, mecânico chegando embaixo do carro no elevador (b-roll)",
     "mecanico_protetor_carter_1.mp4": "2025-10, mecânico (rosto) soltando o protetor embaixo do carro",
@@ -51,5 +51,16 @@
     "Lure 2025-11 a 2026-03 (Star 1F/1s/2F/3F...)": "anúncios antigos da Lure; quase todos com a fachada e o fixo; Alexandre, João, Lúcio e café com leite JÁ USADOS.",
     "brazucazx Star - vídeos (humor, memes, trends de 2026)": "publicados pela agência; só referência de formato.",
     "Copy STAR e Star Serviços Automotivos (Docs do Vilson)": "biblioteca de textos de anúncio sobre câmbio; ver claude/star-acervo-agencias.md"
+  },
+  "usados": {
+    "2026-12-21 reel_preco_599 (anúncio Meta)": [
+      "brutos/visor_oleo_velho_novo.mp4 0,3-2 s e 4-6 s",
+      "brutos/maquina_hoche_nova_2.mp4 0-3,8 s",
+      "brutos/kit_adaptadores_1.mp4 0,5-2,7 s",
+      "brutos/maquina_hoche_detalhe.mp4 1-3 s",
+      "brutos/mecanico_protetor_carter_2.mp4 0-2,2 s",
+      "brutos/mecanico_embaixo_carro.mp4 2,4-4,8 s",
+      "brutos/maquina_hoche_nova_1.mp4 0-2,1 s"
+    ]
   }
 }

@@ -188,13 +188,13 @@
   "repositorio:2026-12/lote-2026-12-16/reel_pajero_ja_passou_voz.mp4": "lote-2026-12-18 quadros 18,4 s visor (story preço e garantia 26/12 19h00) e 7,5 s óleo pingando (dica da ré 27/12 11h50)",
   "_acervo/agencias/brutos/fernando_fala_avaliacao_gratis.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): fala real do Fernando 1,55 a 8,55 s com legenda do Scribe (sem o \"Entre em contato conosco\")",
   "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,4 a 5,2 s visor NOVO x USADO",
-  "_acervo/agencias/brutos/kit_adaptadores_1.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,2 a 3,7 s",
-  "_acervo/agencias/brutos/mecanico_protetor_carter_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 1,2 a 4,5 s mãos soltando o protetor",
+  "_acervo/agencias/brutos/kit_adaptadores_1.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,2 a 3,7 s | 2027-01/trends (carrossel trend Resoluções 2027, feed 01/01 16h10)",
+  "_acervo/agencias/brutos/mecanico_protetor_carter_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 1,2 a 4,5 s mãos soltando o protetor | 2027-01/trends (carrossel trend Resoluções 2027, feed 01/01 16h10)",
   "_acervo/agencias/brutos/maquina_hoche_nova_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,3 a 5,6 s",
-  "_acervo/agencias/brutos/maquina_hoche_detalhe.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 5,2 s",
+  "_acervo/agencias/brutos/maquina_hoche_detalhe.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 5,2 s | 2027-01/trends (carrossel trend Resoluções 2027, feed 01/01 16h10)",
   "_acervo/agencias/brutos/kit_adaptadores_2.mp4": "lote-2026-12-20 reel avaliação grátis (feed 27/12 16h10): 0,5 a 2,4 s",
   "_acervo/agencias/brutos/maquina_hoche_nova_1.mp4": "trends 21/12 reel \"Pra onde foi todo o seu dinheiro?\" (feed 30/12 16h10): 0,3 a 2,1 s",
-  "_acervo/agencias/brutos/mecanico_embaixo_carro.mp4": "trends 21/12 reel \"Pra onde foi todo o seu dinheiro?\" (feed 30/12 16h10): 0 a 1,8 s",
+  "_acervo/agencias/brutos/mecanico_embaixo_carro.mp4": "trends 21/12 reel \"Pra onde foi todo o seu dinheiro?\" (feed 30/12 16h10): 0 a 1,8 s | 2027-01/trends (carrossel trend Resoluções 2027, feed 01/01 16h10); fundo desfocado do reel trend Mensagem automática honesta (feed 03/01 16h10)",
   "_acervo/agencias/brutos/visor_oleo_velho_novo.mp4#trends1221": "trends 21/12: régua de litros 10 a 11,8 s no reel \"Pra onde foi todo o seu dinheiro?\" (30/12) e quadro de 1,0 s (FLUIDO USADO) no carrossel \"Coisas que o seu câmbio deixa em 2026\" (31/12)",
   "_acervo/agencias/editados/depoimento_anderson.mp4": "lote-2026-12-21 reel prova social (feed 28/12 16h10): 19,45-21,85 s e 24,85-31,45 s (trechos curtos, legenda da agência)",
   "_acervo/agencias/editados/depoimento_leandro_corolla.mp4": "lote-2026-12-21 reel prova social (feed 28/12 16h10): 28,75-33,75 s (sem o 'teve um bom desconto')",
@@ -216,7 +216,8 @@
   "WhatsApp Image 2026-12-14 at 10.00.58.jpeg": "2026-12/lote-2026-12-23 (story 26/12 11h50 Citroën C4 Cactus)",
   "WhatsApp Image 2026-12-17 at 14.24.21.jpeg": "2026-12/lote-2026-12-23 (story 28/12 11h50 Nissan Kicks)",
   "WhatsApp Image 2026-12-16 at 15.53.16.jpeg": "2026-12/lote-2026-12-23 (story 29/12 11h50 Hyundai HB20)",
-  "WhatsApp Image 2026-12-17 at 14.27.09.jpeg": "2026-12/lote-2026-12-23 (story 30/12 11h50 Peugeot 2008)"
+  "WhatsApp Image 2026-12-17 at 14.27.09.jpeg": "2026-12/lote-2026-12-23 (story 30/12 11h50 Peugeot 2008)",
+  "2026-12/fontes/carro_1216/foto_pajero_vala.jpg": "2027-01/trends (carrossel trend Resoluções 2027, feed 01/01 16h10)"
  },
  "regras": [
   "JPGs com nome em UUID dentro de Câmbio Automático_ costumam ter figurinhas antigas do Instagram por cima (\"Parcelamos em até 10x\", nome do carro): prefira o HEIC da mesma pasta; use o JPG só se não houver alternativa e se dá para recortar sem as figurinhas.",

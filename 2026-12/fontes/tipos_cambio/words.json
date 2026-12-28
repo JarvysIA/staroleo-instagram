@@ -1,0 +1,452 @@
+[
+  {
+    "text": "[serious,",
+    "type": "word",
+    "start": 0,
+    "end": 0.024
+  },
+  {
+    "text": "confident,",
+    "type": "word",
+    "start": 0.03,
+    "end": 0.047
+  },
+  {
+    "text": "steady",
+    "type": "word",
+    "start": 0.052,
+    "end": 0.058
+  },
+  {
+    "text": "pace]",
+    "type": "word",
+    "start": 0.064,
+    "end": 0.075
+  },
+  {
+    "text": "Seu",
+    "type": "word",
+    "start": 0.081,
+    "end": 0.241
+  },
+  {
+    "text": "carro",
+    "type": "word",
+    "start": 0.321,
+    "end": 0.561
+  },
+  {
+    "text": "é",
+    "type": "word",
+    "start": 0.601,
+    "end": 0.641
+  },
+  {
+    "text": "automático,",
+    "type": "word",
+    "start": 0.841,
+    "end": 1.641
+  },
+  {
+    "text": "CVT",
+    "type": "word",
+    "start": 1.761,
+    "end": 2.321
+  },
+  {
+    "text": "ou",
+    "type": "word",
+    "start": 2.561,
+    "end": 2.641
+  },
+  {
+    "text": "automatizado?",
+    "type": "word",
+    "start": 2.721,
+    "end": 3.841
+  },
+  {
+    "text": "Cada",
+    "type": "word",
+    "start": 4.081,
+    "end": 4.321
+  },
+  {
+    "text": "câmbio",
+    "type": "word",
+    "start": 4.401,
+    "end": 4.801
+  },
+  {
+    "text": "pede",
+    "type": "word",
+    "start": 4.881,
+    "end": 5.081
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 5.121,
+    "end": 5.161
+  },
+  {
+    "text": "óleo",
+    "type": "word",
+    "start": 5.201,
+    "end": 5.521
+  },
+  {
+    "text": "certo",
+    "type": "word",
+    "start": 5.601,
+    "end": 6.001
+  },
+  {
+    "text": "e",
+    "type": "word",
+    "start": 6.081,
+    "end": 6.121
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 6.161,
+    "end": 6.241
+  },
+  {
+    "text": "jeito",
+    "type": "word",
+    "start": 6.401,
+    "end": 6.801
+  },
+  {
+    "text": "certo",
+    "type": "word",
+    "start": 6.881,
+    "end": 7.161
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 7.201,
+    "end": 7.281
+  },
+  {
+    "text": "trocar.",
+    "type": "word",
+    "start": 7.361,
+    "end": 8.081
+  },
+  {
+    "text": "Aqui",
+    "type": "word",
+    "start": 8.161,
+    "end": 8.321
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 8.401,
+    "end": 8.481
+  },
+  {
+    "text": "Star",
+    "type": "word",
+    "start": 8.561,
+    "end": 8.881
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 8.921,
+    "end": 8.961
+  },
+  {
+    "text": "gente",
+    "type": "word",
+    "start": 9.001,
+    "end": 9.121
+  },
+  {
+    "text": "atende",
+    "type": "word",
+    "start": 9.201,
+    "end": 9.521
+  },
+  {
+    "text": "câmbio",
+    "type": "word",
+    "start": 9.601,
+    "end": 9.841
+  },
+  {
+    "text": "manual,",
+    "type": "word",
+    "start": 9.921,
+    "end": 10.561
+  },
+  {
+    "text": "automático,",
+    "type": "word",
+    "start": 10.801,
+    "end": 11.441
+  },
+  {
+    "text": "CVT",
+    "type": "word",
+    "start": 11.521,
+    "end": 12.081
+  },
+  {
+    "text": "e",
+    "type": "word",
+    "start": 12.161,
+    "end": 12.241
+  },
+  {
+    "text": "automatizado,",
+    "type": "word",
+    "start": 12.321,
+    "end": 13.441
+  },
+  {
+    "text": "como",
+    "type": "word",
+    "start": 13.561,
+    "end": 13.681
+  },
+  {
+    "text": "Dualogic",
+    "type": "word",
+    "start": 13.761,
+    "end": 14.401
+  },
+  {
+    "text": "e",
+    "type": "word",
+    "start": 14.481,
+    "end": 14.561
+  },
+  {
+    "text": "Powershift.",
+    "type": "word",
+    "start": 14.641,
+    "end": 15.681
+  },
+  {
+    "text": "Carro",
+    "type": "word",
+    "start": 15.761,
+    "end": 15.921
+  },
+  {
+    "text": "nacional",
+    "type": "word",
+    "start": 16.081,
+    "end": 16.641
+  },
+  {
+    "text": "e",
+    "type": "word",
+    "start": 16.681,
+    "end": 16.721
+  },
+  {
+    "text": "importado.",
+    "type": "word",
+    "start": 16.961,
+    "end": 17.761
+  },
+  {
+    "text": "No",
+    "type": "word",
+    "start": 17.801,
+    "end": 17.841
+  },
+  {
+    "text": "automático,",
+    "type": "word",
+    "start": 17.921,
+    "end": 18.521
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 18.561,
+    "end": 18.601
+  },
+  {
+    "text": "troca",
+    "type": "word",
+    "start": 18.641,
+    "end": 18.881
+  },
+  {
+    "text": "é",
+    "type": "word",
+    "start": 18.921,
+    "end": 18.961
+  },
+  {
+    "text": "completa,",
+    "type": "word",
+    "start": 19.081,
+    "end": 19.761
+  },
+  {
+    "text": "feita",
+    "type": "word",
+    "start": 19.801,
+    "end": 20.001
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 20.081,
+    "end": 20.161
+  },
+  {
+    "text": "máquina,",
+    "type": "word",
+    "start": 20.201,
+    "end": 20.801
+  },
+  {
+    "text": "com",
+    "type": "word",
+    "start": 20.841,
+    "end": 20.881
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 20.921,
+    "end": 20.961
+  },
+  {
+    "text": "adaptador",
+    "type": "word",
+    "start": 21.121,
+    "end": 21.601
+  },
+  {
+    "text": "certo",
+    "type": "word",
+    "start": 21.761,
+    "end": 22.081
+  },
+  {
+    "text": "pro",
+    "type": "word",
+    "start": 22.201,
+    "end": 22.321
+  },
+  {
+    "text": "seu",
+    "type": "word",
+    "start": 22.361,
+    "end": 22.561
+  },
+  {
+    "text": "câmbio.",
+    "type": "word",
+    "start": 22.601,
+    "end": 23.281
+  },
+  {
+    "text": "Sentiu",
+    "type": "word",
+    "start": 23.361,
+    "end": 23.761
+  },
+  {
+    "text": "tranco",
+    "type": "word",
+    "start": 23.801,
+    "end": 24.081
+  },
+  {
+    "text": "ou",
+    "type": "word",
+    "start": 24.161,
+    "end": 24.241
+  },
+  {
+    "text": "demora",
+    "type": "word",
+    "start": 24.361,
+    "end": 24.641
+  },
+  {
+    "text": "pra",
+    "type": "word",
+    "start": 24.681,
+    "end": 24.721
+  },
+  {
+    "text": "engatar?",
+    "type": "word",
+    "start": 24.761,
+    "end": 25.521
+  },
+  {
+    "text": "A",
+    "type": "word",
+    "start": 25.561,
+    "end": 25.601
+  },
+  {
+    "text": "avaliação",
+    "type": "word",
+    "start": 25.681,
+    "end": 26.161
+  },
+  {
+    "text": "é",
+    "type": "word",
+    "start": 26.201,
+    "end": 26.241
+  },
+  {
+    "text": "grátis.",
+    "type": "word",
+    "start": 26.321,
+    "end": 27.041
+  },
+  {
+    "text": "Aqui",
+    "type": "word",
+    "start": 27.121,
+    "end": 27.281
+  },
+  {
+    "text": "na",
+    "type": "word",
+    "start": 27.361,
+    "end": 27.441
+  },
+  {
+    "text": "Star",
+    "type": "word",
+    "start": 27.521,
+    "end": 27.841
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 27.881,
+    "end": 27.921
+  },
+  {
+    "text": "gente",
+    "type": "word",
+    "start": 28.001,
+    "end": 28.241
+  },
+  {
+    "text": "resolve.",
+    "type": "word",
+    "start": 28.561,
+    "end": 29.121
+  }
+]
